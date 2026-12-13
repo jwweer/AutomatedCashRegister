@@ -1,0 +1,10 @@
+build/
+build-coverage/
+docs/
+coverage/
+*.o
+*.gcda
+*.gcno
+*.gcov
+store_data.dat
+cashier_test_data.dat
